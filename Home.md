@@ -4,7 +4,7 @@
 
 [2.自定义消息列表](https://github.com/easemob/easemob-uikit-flutter/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B6%88%E6%81%AF%E5%88%97%E8%A1%A8)
 
-[3.自定义通讯录](https://github.com/easemob/easemob-uikit-flutter/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%81%94%E7%B3%BB%E4%BA%BA%E5%88%97%E8%A1%A8)
+[3.自定义通讯录](https://github.com/easemob/easemob-uikit-flutter/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E9%80%9A%E8%AE%AF%E5%BD%95)
 
 [4.自定义联系人详情](https://github.com/easemob/easemob-uikit-flutter/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%81%94%E7%B3%BB%E4%BA%BA%E8%AF%A6%E6%83%85%E9%A1%B5%E9%9D%A2)
 
