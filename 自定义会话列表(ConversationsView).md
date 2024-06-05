@@ -1,5 +1,3 @@
-# 自定义会话列表页面(ConversationsView)
-
 会话列表提供了两种方式构造, 这两种方式都提供了对会话列表的自定义参数。
 
 ## ConversationView()
